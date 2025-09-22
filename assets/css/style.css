@@ -506,16 +506,19 @@ h5{
 
 }
 
+
 .project1{
   display: flex;
-  flex-direction: row;
-  padding-top: 80px;
-  padding-left: 550px;
+  flex-direction: row;  
+  justify-content: flex-end;
   align-items: center;
+  padding-top: 50px;
+  padding-right: 160px;
 }
 .project1 img{
-  width: 502px;
-  height: 219px;
+  width: 600px;
+  height: 300px;
+  border-radius: 10px;
 }
 
 h6{
@@ -537,13 +540,15 @@ h6{
   display: flex;
   flex-direction: row;
   align-items: center;
+  justify-content: flex-start;
   padding-top: 50px;
-  padding-left: 150px;
+  padding-left: 160px;
 }
 
 .project2 img{
-  width: 585px;
-  height: 254px;
+  width: 600px;
+  height: 300px;
+  border-radius: 10px;
 }
 
 .nameproject2{
@@ -554,13 +559,15 @@ h6{
   display: flex;
   flex-direction: row;
   align-items: center;
+  justify-content: flex-end;
   padding-top: 50px;
-  padding-left: 550px;
+  padding-right: 160px;
 }
 
 .project3 img{
-  width: 537px;
-  height: 208px;
+  width: 600px;
+  height: 300px;
+  border-radius: 10px;
 }
 
 .nameproject3{
@@ -568,8 +575,9 @@ h6{
 }
 
 .project4 img{
-  width: 561px;
-  height: 262px;
+  width: 100%;
+  height:100%;
+  border-radius: 10px;
 }
 
 .project4{
@@ -577,13 +585,19 @@ h6{
   flex-direction: row;
   align-items: center;
   padding-top: 50px;
-  justify-content: flex-end;
-  padding-right: 70px;
+  justify-content: flex-start;
+  padding-left: 160px;
+}
+
+.nameproject4{
+  padding-left: 30px;
 }
 
 .project5 img{
-  width: 555px;
-  height: 205px ;
+  width: 600px;
+  height: 300px;
+  border-radius: 10px;
+  
 }
 
 .project5{
@@ -591,8 +605,9 @@ h6{
   flex-direction: row;
   align-items: center;
   padding-top: 50px;
-  padding-left: 250px;
+  justify-content: flex-end;
   padding-bottom: 100px;
+  padding-right: 160px;
 }
 
 #contact{
@@ -705,3 +720,61 @@ align-items: center;
 .end{
   margin-bottom: 30px;
 }
+
+
+
+
+
+
+.carousel-container {
+    position: relative;
+    width: 600px;
+    height: 300px;
+    overflow: hidden;
+}
+
+/* Toutes les images du carrousel sont cachées par défaut */
+.mySlides, .mySlides2, .mySlides3, .mySlides4, .mySlides5 {
+    display: none;
+    width: 600px;
+    height: 300px;
+    object-fit: cover;
+}
+
+/* Seule la première image est visible */
+.mySlides:first-of-type, 
+.mySlides2:first-of-type, 
+.mySlides3:first-of-type, 
+.mySlides4:first-of-type, 
+.mySlides5:first-of-type {
+    display: block;
+}
+
+/* Flèches de navigation sur les côtés */
+.carousel-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(179, 175, 170, 0.8);
+    color: #1d2021;
+    border: none;
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.3s;
+    z-index: 10;
+}
+
+.carousel-arrow:hover {
+    background-color: rgba(179, 175, 170, 1);
+}
+
+.carousel-arrow.left { left: 10px; }
+.carousel-arrow.right { right: 10px; }
+
