@@ -574,10 +574,14 @@ h6{
   padding-left: 30px;
 }
 
+
 .project4 img{
-  width: 100%;
-  height:100%;
+  width: 600px;
+  height:300px;
   border-radius: 10px;
+ 
+
+ 
 }
 
 .project4{
@@ -587,6 +591,7 @@ h6{
   padding-top: 50px;
   justify-content: flex-start;
   padding-left: 160px;
+
 }
 
 .nameproject4{
@@ -597,6 +602,7 @@ h6{
   width: 600px;
   height: 300px;
   border-radius: 10px;
+  object-fit: contain;
   
 }
 
@@ -721,11 +727,6 @@ align-items: center;
   margin-bottom: 30px;
 }
 
-
-
-
-
-
 .carousel-container {
     position: relative;
     width: 600px;
@@ -733,15 +734,14 @@ align-items: center;
     overflow: hidden;
 }
 
-/* Toutes les images du carrousel sont cachées par défaut */
 .mySlides, .mySlides2, .mySlides3, .mySlides4, .mySlides5 {
     display: none;
-    width: 600px;
-    height: 300px;
-    object-fit: cover;
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
 }
 
-/* Seule la première image est visible */
+
 .mySlides:first-of-type, 
 .mySlides2:first-of-type, 
 .mySlides3:first-of-type, 
@@ -750,7 +750,7 @@ align-items: center;
     display: block;
 }
 
-/* Flèches de navigation sur les côtés */
+
 .carousel-arrow {
     position: absolute;
     top: 50%;
@@ -777,4 +777,477 @@ align-items: center;
 
 .carousel-arrow.left { left: 10px; }
 .carousel-arrow.right { right: 10px; }
+
+
+
+
+
+
+
+
+
+/*RESPONSIVE */
+
+/* CSS Responsive - Layout en Colonne */
+
+/* Tablette (768px - 1024px) */
+@media screen and (max-width: 1024px) {
+  
+  /* Header reste horizontal mais plus compact */
+  header ul {
+    padding: 15px;
+    justify-content: center;
+    gap: 30px;
+  }
+  
+  /* Section principale - tout en colonne */
+  #firstWeb {
+    height: auto;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 20px;
+    text-align: center;
+  }
+  
+  .firstTitle, .imgArrow, .title {
+    width: 100%;
+    margin-bottom: 40px;
+  }
+  
+  .picture {
+    padding-top: 0;
+    order: -1; /* Image en premier */
+  }
+  
+  .portrait {
+    padding-left: 0;
+    width: 100%;
+  }
+  
+  h2 {
+    width: 100%;
+    font-size: 30px;
+  }
+  
+  .deconstructed {
+    font-size: 45px;
+    height: 100px;
+  }
+  
+  .linksocial {
+    padding: 20px 0;
+    text-align: center;
+    width: 100%;
+  }
+  
+  /* Section intro - tout en colonne */
+  #intro {
+    height: auto;
+    flex-direction: column;
+    padding: 40px 0;
+    margin: 20px 0;
+  }
+  
+  .present {
+    width: 100%;
+    padding: 0 20px;
+    text-align: center;
+  }
+  
+  .skills {
+    width: 100%;
+    padding: 40px 20px 20px;
+  }
+  
+  .card {
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+  }
+  
+  .hi {
+    width: 100%;
+    padding: 0 20px;
+    font-size: 28px;
+    text-align: center;
+  }
+  
+  /* Projets - tout en colonne */
+  .project1, .project2, .project3, .project4, .project5 {
+    flex-direction: column !important;
+    justify-content: center !important;
+    align-items: center;
+    padding: 30px 20px !important;
+    text-align: center;
+  }
+  
+  .project1 img, .project2 img, .project3 img, .project4 img, .project5 img {
+    width: 100%;
+    max-width: 600px;
+    height: 300px;
+    object-fit: contain;
+    margin-bottom: 20px;
+  }
+  
+  .nameproject2, .nameproject3, .nameproject4 {
+    padding-left: 0;
+    padding-top: 0;
+  }
+  
+  .projects {
+    order: 1; /* Texte après l'image */
+  }
+  
+  .carousel-container {
+    width: 100%;
+    max-width: 600px;
+    height: 300px;
+    margin: 0 auto 20px;
+  }
+  
+  /* Contact - tout en colonne */
+  #contact {
+    height: auto;
+    padding: 40px 20px;
+    text-align: center;
+  }
+  
+  .contactname {
+    flex-direction: column;
+    gap: 20px;
+  }
+  
+  .infocontact {
+    width: 100%;
+    padding: 20px 0;
+    font-size: 32px;
+  }
+  
+  #contact h2 {
+    font-size: 70px;
+    width: 100%;
+    padding: 0;
+  }
+  
+  .footer {
+    flex-direction: column;
+    gap: 20px;
+  }
+}
+
+/* Mobile (max 768px) - Tout en colonne */
+@media screen and (max-width: 768px) {
+  
+  /* Header en colonne */
+  header ul {
+    flex-direction: column;
+    gap: 15px;
+    padding: 20px;
+    text-align: center;
+  }
+  
+  /* Loading adapté */
+  .loading-container {
+    font-size: 60px;
+  }
+  
+  .loading-container p {
+    font-size: 30px;
+    margin-left: 0;
+    text-align: center;
+  }
+  
+  /* Section principale - colonne centrée */
+  #firstWeb {
+    padding: 30px 15px;
+  }
+  
+  .picture img {
+    width: 200px;
+    height: 280px;
+  }
+  
+  h1 {
+    font-size: 35px;
+  }
+  
+  h2 {
+    font-size: 24px;
+    line-height: 32px;
+  }
+  
+  .deconstructed {
+    font-size: 35px;
+    height: 80px;
+  }
+  
+  /* Section intro - colonne */
+  .hi {
+    font-size: 24px;
+    line-height: 36px;
+    padding: 0 15px;
+    height: auto;
+  }
+  
+  h3 {
+    font-size: 45px;
+    padding: 20px 0;
+  }
+  
+  .card1, .card2, .card3 {
+    width: 220px;
+    height: 220px;
+  }
+  
+  .cardskills, .cardskills2, .cardskills3 {
+    padding-left: 50px;
+  }
+  
+  /* Projets - colonne mobile */
+  h5 {
+    font-size: 45px;
+    padding: 30px 0 20px;
+    text-align: center;
+  }
+  
+  h6 {
+    font-size: 28px;
+    padding: 0;
+    margin-bottom: 10px;
+  }
+  
+  .project1, .project2, .project3, .project4, .project5 {
+    padding: 25px 15px !important;
+  }
+  
+  .project1 img, .project2 img, .project3 img, .project4 img, .project5 img {
+    width: 100%;
+    max-width: 100%;
+    height: 220px;
+    object-fit: contain;
+  }
+  
+  .carousel-container {
+    height: 220px;
+  }
+  
+  .mySlides, .mySlides2, .mySlides3, .mySlides4, .mySlides5 {
+    object-fit: contain;
+  }
+  
+  /* Contact - colonne mobile */
+  #contact {
+    padding: 30px 15px;
+  }
+  
+  #contact h2 {
+    font-size: 45px;
+  }
+  
+  .infocontact {
+    font-size: 26px;
+    letter-spacing: 1px;
+    padding: 15px 0;
+  }
+  
+  .mailto {
+    font-size: 28px;
+  }
+  
+  .linkss ul {
+    flex-direction: column;
+    gap: 15px;
+    padding: 0;
+  }
+  
+  .contactname p {
+    padding: 0;
+  }
+  
+  .contactname .myname {
+    font-size: 35px;
+  }
+}
+
+/* Petit mobile (max 480px) - Ultra colonne */
+@media screen and (max-width: 480px) {
+  
+  /* Header compact */
+  header ul {
+    padding: 15px 10px;
+    gap: 12px;
+  }
+  
+  .btn-flip {
+    font-size: 14px;
+    line-height: 28px;
+  }
+  
+  /* Loading petit */
+  .loading-container {
+    font-size: 45px;
+  }
+  
+  .loading-container p {
+    font-size: 22px;
+  }
+  
+  /* Section principale mini */
+  #firstWeb {
+    padding: 20px 10px;
+  }
+  
+  .picture img {
+    width: 160px;
+    height: 240px;
+  }
+  
+  h1 {
+    font-size: 28px;
+  }
+  
+  h2 {
+    font-size: 20px;
+    line-height: 28px;
+  }
+  
+  .deconstructed {
+    font-size: 28px;
+    height: 65px;
+  }
+  
+  /* Section intro mini */
+  .hi {
+    font-size: 20px;
+    line-height: 30px;
+  }
+  
+  h3 {
+    font-size: 35px;
+  }
+  
+  .card1, .card2, .card3 {
+    width: 180px;
+    height: 180px;
+  }
+  
+  .card h4 {
+    font-size: 18px;
+  }
+  
+  .cardskills p, .cardskills2 p, .cardskills3 p {
+    font-size: 16px;
+  }
+  
+  .cardskills, .cardskills2, .cardskills3 {
+    padding-left: 30px;
+  }
+  
+  /* Projets mini */
+  h5 {
+    font-size: 35px;
+    padding: 20px 0 15px;
+  }
+  
+  h6 {
+    font-size: 24px;
+  }
+  
+  .projects p {
+    font-size: 15px;
+    padding: 0;
+  }
+  
+  .project1, .project2, .project3, .project4, .project5 {
+    padding: 20px 10px !important;
+  }
+  
+  .project1 img, .project2 img, .project3 img, .project4 img, .project5 img {
+    height: 180px;
+  }
+  
+  .carousel-container {
+    height: 180px;
+  }
+  
+  /* Contact mini */
+  #contact {
+    padding: 25px 10px;
+  }
+  
+  #contact h2 {
+    font-size: 32px;
+  }
+  
+  .infocontact {
+    font-size: 22px;
+  }
+  
+  .mailto {
+    font-size: 24px;
+  }
+  
+  .contactname p {
+    font-size: 16px;
+  }
+  
+  .contactname .myname {
+    font-size: 28px;
+  }
+}
+
+/* Règles générales pour la colonne */
+@media screen and (max-width: 1024px) {
+  
+  /* Forcer le layout en colonne */
+  .project1, .project2, .project3, .project4, .project5 {
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    text-align: center;
+  }
+  
+  /* Toutes les images s'adaptent */
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+  
+  /* Pas de débordement horizontal */
+  body {
+    overflow-x: hidden;
+  }
+  
+  /* Wrapper responsive */
+  .wrapper {
+    width: 100%;
+    max-width: 250px;
+    margin: 0 auto;
+  }
+  
+  /* Espacement uniforme */
+  section {
+    margin: 20px 0;
+  }
+}
+
+/* Mode paysage mobile - reste en colonne */
+@media screen and (max-height: 600px) and (orientation: landscape) {
+  .loading-container {
+    font-size: 35px;
+  }
+  
+  .loading-container p {
+    font-size: 18px;
+  }
+  
+  #firstWeb, #intro, #contact {
+    padding: 15px;
+  }
+  
+  .picture {
+    padding-top: 10px;
+  }
+}
+
 
